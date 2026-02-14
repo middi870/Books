@@ -1,0 +1,55 @@
+# Nephritis
+
+## DEF - It is the inflammation of Kidney is caled Nephritis.
+
+## Causes -
+        ### Streptococal Infection
+  
+## Types -
+        ### Acute Nephritis
+        ### Chronic Nephritis 
+
+# Acute Nephritis - 
+
+## Signs and Symptoms - 
+        ### Fever, Headache, Pain in the back, vomiting, Taechycardia, Haematuria, Albuminuria, Hypertension, Oedema of Face and Feet.
+
+## Investigation -
+        ### Hb, TLC, DLC, Blood Urea, Creatinine 
+        ### Uric RE 
+        ### USG Abdomen 
+        ### X-Ray KUB 
+        ### IVP 
+
+## Treatment -
+        ### Bed Rest 
+        ### Protien Restircted diet 
+        ### Salt Restirctred Diet 
+        ### Start antibiotic 
+        ### And Symptomatic Treatment if required. 
+  
+# Chronic Nephritis -
+
+## Signs and Symptoms -
+        ### Oedema of Face and Feet
+        ### HTN
+        ### Protien Urea 
+        ### Oliguria (ppt. pf urine formation) 
+        ### Renal Failure 
+        ### Coma 
+
+## Investigation -
+        ### Hb, TLC, DLC, Blood urea, Creatinine 
+        ### Urine RE 
+        ### USG Abdomen 
+        ### X-Ray KUB 
+        ### IVP 
+
+## Treatment -
+        ### Bed Rest 
+        ### Protien Restricted Diet 
+        ### Salt Restricted Diet 
+        ### Antibiotic 
+        ### Prednisolone 
+        ### Start I.V Fluids 
+        ### Inject Lasix 

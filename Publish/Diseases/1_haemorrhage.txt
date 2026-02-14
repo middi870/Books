@@ -1,0 +1,46 @@
+#HAEMORRAGE
+
+##DEF - Haemorrhage is the escape of the blood from the blood vessel.
+
+##Classification of Heamorrhage
+
+### According to blood vessel
+
+	#### Arterial bleeding - It is bright red in color; the blood escapes from the proximal end of the artery.
+	#### Venous Bleeding - It is dark purplish in the colour, the blood escapes from the distal end of the vein.
+	#### Capillary bleeding - The oozing from a wound surface.
+
+### According to the time
+
+	#### Primary haemorrhage - which occurs immediately after injury.
+	#### Reactionary haemorrhage - which occurs after the injury or operation.
+	#### Secondary Haemorrhage - which occurs after 14 days of injury or opertaion due to sepsis.
+
+### According to visiblity
+
+	#### External or Revealed - which is visible.
+	#### Internal or concealed - which is not visible.
+
+## Signs and symptoms - 
+
+### Paler
+### Rapid and Feeble Pulse
+### Subnormal temperature
+### Deep Sighing respiration leading to air hunger.
+### Cold and Clammy skin.
+### Veins collapsed
+### Pupils dialated
+### Restlessness.
+### Increasing thirst; mouth dry
+### Diminished vision.
+### Anxious looks.
+
+## Management - 
+
+### arrest  Haemorhage.
+### to prevent the complication.
+### to arrest bleeding by tourniquale or distal pressure.
+### Check vital paramenters.
+### Keeps the patients elvated
+### Start Oxygen, and I.V Fluids.
+

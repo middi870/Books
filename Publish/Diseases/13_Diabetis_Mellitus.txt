@@ -1,0 +1,34 @@
+# Diabetis Mellitus
+
+## DEF - Diabetic mellitus is a metabolic disorder which involves netabolic of all the body which is 
+Carbohydrate, Fat, Protein metabolism.
+
+## Causes - It is due to Beta-cells of pancreas resulting in loss production of insulin hormone is 
+Responsible for mantaining normal blood glucose lable there for in case of Diabetis mellitus we tined
+hyperglacemea this disease occur in any this can be because of genetic Reasons.
+
+## Signs and Symptoms -
+        ### Poly-urea - Increase frequency
+        ### Poly-dypsia - Increase Thirst
+        ### Poly-phagia - Increase Appetite
+        ### Weight loss
+        ### Increase weakness
+        ### Recurrent Infection, Skin infection
+        ### Ratinopathy, Nephropathy, Neuropathy, Cataract.
+
+## Investigation -
+        ### High blood sugar level
+        ### In case of diabetic nephropathy there will be albumins urine
+        ### Presece of sugar in Urine
+        ### Keton body in urine
+
+## Management -
+        ### Dietery control -
+            #### Reduce caloric intake
+            #### Reduce carbohydrate intake
+            #### Reduce fat intake
+        ### Excercise -
+            #### Regular walk are adviced
+        ### Drug Theraphy -
+            #### Tab - dionil, Metformin
+            #### Insulin
